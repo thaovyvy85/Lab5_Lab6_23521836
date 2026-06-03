@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Exercise3Fitness" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/pink_primary</item>
+        <item name="colorSecondary">@color/pink_secondary</item>
+        <item name="android:windowBackground">@color/pink_background</item>
+    </style>
+</resources>
