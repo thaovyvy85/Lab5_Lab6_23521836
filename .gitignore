@@ -1,0 +1,68 @@
+# Gradle
+.gradle/
+/build/
+**/build/
+
+# Local configuration
+/local.properties
+/.idea/
+*.iml
+
+# Android Studio captures
+/captures/
+
+# IntelliJ
+/.idea/workspace.xml
+/.idea/libraries
+
+# Generated files
+/out/
+/gen/
+
+# Kotlin/Java
+*.class
+*.log
+
+# Android artifacts
+*.apk
+*.ap_
+*.dex
+*.class
+*.so
+*.jar
+
+# Signing
+*.jks
+*.keystore
+
+# Native
+.externalNativeBuild/
+.cxx/
+
+# Misc
+.DS_Store
+*.swp
+.vscode/
+
+# Gradle wrapper
+/gradle-wrapper.jar
+
+# Build reports
+/build/reports/
+
+# Ignore packaging files
+*.aab
+
+# KAPT
+/kapt3/
+
+# NDK
+obj/
+
+# Temporary files
+tmp/
+
+# Others
+.idea/
+*.iml
+

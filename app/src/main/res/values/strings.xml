@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pink Document Cleaner</string>
+    <string name="load_image">Load Image</string>
+    <string name="filter_g1">g1</string>
+    <string name="filter_g2">g2</string>
+    <string name="filter_g3">g3</string>
+    <string name="filter_g4">g4</string>
+    <string name="filter_g5">g5</string>
+    <string name="preview_content_description">Document preview</string>
+    <string name="status_idle">Load a document image and apply a shadow removal preset.</string>
+    <string name="load_cancelled">Image selection was cancelled.</string>
+    <string name="opencv_failed">OpenCV failed to initialize on this device.</string>
+    <string name="load_failed">Unable to decode the selected image.</string>
+    <string name="image_loaded">Document loaded. Choose a filter preset to process shadows.</string>
+    <string name="select_image_first">Load an image before applying a filter.</string>
+    <string name="processing_message">Processing with %1$s…</string>
+    <string name="completed_message">%1$s completed successfully.</string>
+</resources>
