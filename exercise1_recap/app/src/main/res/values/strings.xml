@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Service Recap Lab</string>
+    <string name="start_background_task">Start Background Task</string>
+    <string name="start_foreground_service">Start Foreground Service</string>
+    <string name="bind_to_service">Bind to Service</string>
+    <string name="bound_counter_default">Bound counter: not connected yet</string>
+    <string name="bound_counter_value">Bound counter: %1$d</string>
+    <string name="async_default">AsyncTask status: idle</string>
+    <string name="foreground_service_title">Foreground Counting Service</string>
+</resources>
